@@ -16,4 +16,4 @@ Vai alla [[HOME]]
 
 Vai alla [[CREDITS]]
 
-[[Vai al primo metodo|Installazione#Secondo-metodo]]
+[[Vai al primo metodo|Installazione]]
