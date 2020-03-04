@@ -1,4 +1,12 @@
 # Welcome to the prova_4 wiki!
-**prima di iniziare**
+## prima di iniziare
+Lorem ip uset du decan esem 
 
-LOOOOOOOLL
+## Secondo metodo 
+
+Ant posom et sol 
+
+Link: 
+
+### Esterni
+[Vai alla documentazione](https://github.com/simopisa/eserciziinfo/issues/1)
