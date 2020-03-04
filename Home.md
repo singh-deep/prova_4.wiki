@@ -13,3 +13,7 @@ Link:
 
 ### Interni 
 Vai alla [[HOME]]
+
+Vai alla [[CREDITS]]
+
+[[Vai al primo metodo|Installazione#prima-di-iniziare]]
