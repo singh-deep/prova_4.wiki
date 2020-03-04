@@ -10,3 +10,6 @@ Link:
 
 ### Esterni
 [Vai alla documentazione](https://github.com/simopisa/eserciziinfo/issues/1)
+
+### Interni 
+Vai alla [[HOME]]
