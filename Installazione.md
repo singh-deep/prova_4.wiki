@@ -2,6 +2,10 @@
 
 **non so cosa scrivere**
 
+## Primo metodo 
+scrivo qualcosa per il primo metodo perche non so cosa scrivere per il primo metodo 
+
+
 ## Secondo metodo 
 
 Ant posom et sol 
